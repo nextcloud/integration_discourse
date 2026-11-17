@@ -13,7 +13,7 @@
     "Connected accounts" : "Verbundene Konten",
     "Discourse integration" : "Discourse-Einbindung",
     "Integration of Discourse forum and mailing list management system" : "Integration des Discourse-Forums und des Mailinglisten-Managementsystems",
-    "Discourse integration provides a dashboard widget displaying your important notifications\n    and the ability to find topics and posts with Nextcloud's unified search." : "Die Discourse-Einbindung bietet ein Dashboard-Widget mit wichtigen Benachrichtigungen\n und die Möglichkeit, Themen und Beiträge mit der einheitlichten Suche von Nextcloud zu finden.",
+    "Discourse integration provides a dashboard widget displaying your important notifications\n    and the ability to find topics and posts with Nextcloud's unified search." : "Die Discourse-Einbindung bietet ein Dashboard-Widget mit wichtigen Benachrichtigungen\n    und die Möglichkeit, Themen und Beiträge mit der einheitlichen Suche von Nextcloud zu finden.",
     "For example, https://help.nextcloud.com" : "Zum Beispiel: https://help.nextcloud.com",
     "Successfully connected to Discourse!" : "Erfolgreich mit Discourse verbunden!",
     "Discourse API-key could not be obtained:" : "Discourse API-Schlüssel konnte nicht abgerufen werden:",
