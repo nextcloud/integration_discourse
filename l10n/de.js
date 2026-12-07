@@ -48,6 +48,6 @@ OC.L10N.register(
     "No Discourse notifications!" : "Keine Discourse-Benachrichtigungen!",
     "Failed to get Discourse notifications" : "Discourse-Benachrichtigungen konnten nicht abgerufen werden",
     "_{nb} item in your admins inbox_::_{nb} items in your admins inbox_" : ["{nb} Eintrag in Deinem-Posteingang","{nb} Einträge in deinem Posteingang"],
-    "_{nb} item in your moderators inbox_::_{nb} items in your moderators inbox_" : ["{nb} Element in deinem Moderatoren-Posteingang","{nb} Elemente in deinem Moderatoren-Posteingang"]
+    "_{nb} item in your moderators inbox_::_{nb} items in your moderators inbox_" : ["{nb} Element in deinem Moderations-Posteingang","{nb} Elemente in deinem Moderations-Posteingang"]
 },
 "nplurals=2; plural=(n != 1);");
