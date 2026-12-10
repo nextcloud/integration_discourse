@@ -6,6 +6,8 @@
 import { createApp } from 'vue'
 import PersonalSettings from './components/PersonalSettings.vue'
 
+import '@nextcloud/dialogs/style.css'
+
 const app = createApp(PersonalSettings)
 app.mixin({ methods: { t, n } })
 app.mount('#discourse_prefs')
