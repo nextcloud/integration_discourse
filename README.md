@@ -15,6 +15,15 @@ The account configuration happens in the "Connected accounts" user settings sect
 
 A link to the "Connected accounts" user settings section will be displayed in the widget for users who didn't configure a Discourse account.
 
+## Audit log
+
+With the Auditing / Logging app (`admin_audit`) enabled, these actions are written to the audit log. On Nextcloud 36 and later each entry also carries its operation id.
+
+| Operation | Logged when |
+| --- | --- |
+| `integration_discourse.account.connected` | A user connects their Discourse account (Discourse user name and server address are logged, never the API key) |
+| `integration_discourse.account.disconnected` | A user disconnects their Discourse account |
+
 ## 🛠️ State of maintenance
 
 While there are some things that could be done to further improve this app, the app is currently maintained with **limited effort**. This means:
