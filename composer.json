@@ -27,7 +27,7 @@
 		"bamarni/composer-bin-plugin": "^1.9"
     },
     "require-dev": {
-		"nextcloud/ocp": "dev-master",
+		"nextcloud/ocp": "dev-stable33",
 		"nextcloud/coding-standard": "^1.1",
 		"phpunit/phpunit": "^11"
 	},
@@ -36,7 +36,7 @@
 			"bamarni/composer-bin-plugin": true
 		},
 		"platform": {
-			"php": "8.3"
+			"php": "8.2"
 		}
 	},
 	"extra": {
