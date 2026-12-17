@@ -8,6 +8,7 @@
 namespace OCA\Discourse\Controller;
 
 use OCA\Discourse\AppInfo\Application;
+use OCA\Discourse\AuditLog\Operation;
 use OCA\Discourse\Service\DiscourseAPIService;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http\Attribute\NoAdminRequired;
@@ -15,6 +16,7 @@ use OCP\AppFramework\Http\Attribute\NoCSRFRequired;
 use OCP\AppFramework\Http\Attribute\PasswordConfirmationRequired;
 use OCP\AppFramework\Http\DataResponse;
 use OCP\AppFramework\Http\RedirectResponse;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IAppConfig;
 use OCP\IConfig;
 use OCP\IL10N;
@@ -41,6 +43,7 @@ class ConfigController extends Controller {
 		private IL10N $l,
 		private DiscourseAPIService $discourseAPIService,
 		private ?string $userId,
+		private IEventDispatcher $eventDispatcher,
 	) {
 		parent::__construct($appName, $request);
 	}
@@ -74,6 +77,10 @@ class ConfigController extends Controller {
 			$this->config->deleteUserValue($this->userId, Application::APP_ID, 'user_name');
 			$this->config->deleteUserValue($this->userId, Application::APP_ID, 'token');
 			$this->config->deleteUserValue($this->userId, Application::APP_ID, 'nonce');
+			$this->eventDispatcher->dispatchTyped(Operation::AccountDisconnected->event(
+				'Discourse account of user %s was disconnected',
+				['userId' => $this->userId],
+			));
 		}
 		return new DataResponse('');
 	}
@@ -160,6 +167,14 @@ class ConfigController extends Controller {
 					$this->config->setUserValue($this->userId, Application::APP_ID, 'user_id', $info['current_user']['id']);
 					$this->config->setUserValue($this->userId, Application::APP_ID, 'user_name', $info['current_user']['username']);
 				}
+				$this->eventDispatcher->dispatchTyped(Operation::AccountConnected->event(
+					'Discourse account %s on %s was connected for user %s',
+					[
+						'externalUserName' => $this->config->getUserValue($this->userId, Application::APP_ID, 'user_name'),
+						'discourseUrl' => $url,
+						'userId' => $this->userId,
+					],
+				));
 				return new RedirectResponse(
 					$this->urlGenerator->linkToRoute('settings.PersonalSettings.index', ['section' => 'connected-accounts'])
 					. '?discourseToken=success'
