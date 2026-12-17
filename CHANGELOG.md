@@ -10,6 +10,17 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [3.4.0] - 2026-12-17
+
+### Added
+
+- Log Discourse account connect and disconnect events to the admin audit log with Nextcloud 36 operation IDs (compatible with Nextcloud 33–35) @AndyScherzinger [#116](https://github.com/nextcloud/integration_discourse/pull/116)
+- Add release relay workflow @AndyScherzinger [#113](https://github.com/nextcloud/integration_discourse/pull/113)
+
+### Changed
+
+- Update dependencies and workflows and add support for Nextcloud 36 @lukasdotcom [#115](https://github.com/nextcloud/integration_discourse/pull/115)
+
 ## 3.3.0 - 2026-07-21
 
 ### Changed

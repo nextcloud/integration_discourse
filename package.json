@@ -1,6 +1,6 @@
 {
 	"name": "integration_discourse",
-	"version": "0.0.1",
+	"version": "3.4.0",
 	"description": "Discourse integration",
 	"main": "index.js",
 	"directories": {
