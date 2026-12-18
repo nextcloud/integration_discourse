@@ -40,7 +40,7 @@
     "Disconnect from Discourse" : "Verbinding met Discourse verbreken",
     "Enable unified search for topics" : "Geünificeerd zoeken naar onderwerpen inschakelen",
     "Enable searching for posts" : "Zoeken naar berichten inschakelen",
-    "Everything you type in the search bar will be sent to your Discourse instance." : "Alles wat je in de zoekbalk typt, wordt naar je Discourse-server verstuurd.",
+    "Everything you type in the search bar will be sent to your Discourse instance." : "Alles wat je in de zoekbalk typt, wordt naar je Discourse-server verzonden.",
     "No Discourse account connected" : "Geen Discourse-account verbonden",
     "Error connecting to Discourse" : "Fout bij het verbinden met Discourse",
     "No Discourse notifications!" : "Geen Discourse-meldingen!",
