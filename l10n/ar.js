@@ -42,6 +42,7 @@ OC.L10N.register(
     "Disconnect from Discourse" : "قطع الاتصال عن منصة المحادثات Disourse ",
     "Enable unified search for topics" : "تمكين البحث الموحد عن المواضيع",
     "Enable searching for posts" : "تمكين البحث عن المنشورات",
+    "Everything you type in the search bar will be sent to your Discourse instance." : "كل ما تكتبه في شريط البحث سيتم إرساله إلى خادم Discourse الخاص بك.",
     "No Discourse account connected" : "لا يوجد حساب متصل لمنصة المحادثات Discourse",
     "Error connecting to Discourse" : "خطأ في الاتصال بمنصة المحادثات Discourse",
     "No Discourse notifications!" : "لا توجد إخطارات لمنصة المحادثات Discourse!",

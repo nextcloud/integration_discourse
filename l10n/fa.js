@@ -1,7 +1,7 @@
 OC.L10N.register(
     "integration_discourse",
     {
-    "Discourse" : "گفتگو",
+    "Discourse" : "Discourse",
     "Error during authentication exchanges" : "خطا در تبادل احراز هویت",
     "No API key returned by Discourse" : "کلید API توسط Discourse بازگردانده نشد",
     "Discourse read notifications" : "اعلان‌های خوانده شده Discourse",
