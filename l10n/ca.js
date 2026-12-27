@@ -23,7 +23,7 @@ OC.L10N.register(
     "Discourse URL is invalid" : "L'URL de Discourse no és vàlid",
     "Discourse options saved" : "Opcions de Discourse desades.",
     "Failed to save Discourse options" : "No s'han pogut desar les opcions de Discourse",
-    "Failed to save Discourse nonce" : "No s' ha pogut desar el nonce de Discourse",
+    "Failed to save Discourse nonce" : "No s'ha pogut desar el nonce de Discourse",
     "Protocol handler registration requires a secure context (https) or is not supported by your browser" : "El registre del gestor de protocol requereix un context segur (https) o el vostre navegador no l'admet",
     "If you fail getting access to your Discourse account, this is probably because your Discourse instance is not authorized to give API keys to your Nextcloud instance." : "Si no teniu accés al vostre compte de Discourse, probablement és perquè la seva instància de Discourse no està autoritzada per donar claus d'API a la instància Nextcloud.",
     "Ask the Discourse admin to add this URI to the \"allowed_user_api_auth_redirects\" list in admin settings:" : "Demaneu a l'administrador de Discourse que afegeixi aquest URI a la llista \"allowed_user_api_auth_redirects\" a la configuració de l'administrador:",
