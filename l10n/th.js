@@ -11,7 +11,7 @@ OC.L10N.register(
     "Discourse topics" : "หัวข้อใน Discourse",
     "posts" : "โพสต์",
     "Bad HTTP method" : "เมธอด HTTP ไม่ถูกต้อง",
-    "Bad credentials" : "ข้อมูลรับรองไม่ถูกต้อง",
+    "Bad credentials" : "ข้อมูลประจำตัวไม่ถูกต้อง",
     "Connected accounts" : "บัญชีที่เชื่อมต่อ",
     "Discourse integration" : "การผสานรวม Discourse",
     "Integration of Discourse forum and mailing list management system" : "การผสานรวมระบบจัดการฟอรัมและรายชื่ออีเมล Discourse",
